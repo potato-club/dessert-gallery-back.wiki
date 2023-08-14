@@ -28,35 +28,35 @@
 
 - **각 서비스 역할**
 >   - `Chat Service` 
->       - 
+>       - 1
 >
 >   - `Mail Service` 
->       - 
+>       - 2
 >
 >   - `KakaoMap Service` 
->       -
+>       - 3
 >
 >   - `Follow Service` 
->       -
+>       - 4
 >
 >   - `User Service` 
->       -
+>       - 5
 >
 >   - `Store Service`
->       - `Store Service`
->           -  
->       - `StoreBoard Service`
->           - 
->       - `StoreList Service`
->           - 
->       - `NoticeBoard Service`
->           - 
+>       - Store Service
+>           - 6
+>       - StoreBoard Service
+>           - 7
+>       - StoreList Service
+>           - 8
+>       - NoticeBoard Service
+>           - 9
 >
 >   - `Review Service` 
->       -
+>       - 10
 >
 >   - `AWS S3 Service` 
->       -
+>       - 11
 
 <br/>
 
