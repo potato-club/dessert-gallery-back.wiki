@@ -95,12 +95,13 @@
     ![화면 캡처 2023-08-14 200832](https://github.com/potato-club/dessert-gallery-back/assets/84797433/6913c9f6-f124-405a-8a61-b1e5f415226f)
 
 - 메인 페이지
-    - 입력 바람
+    - 가게 별점을 통한 인기 가게 조회함.
+    - 가게 게시글과 리뷰 데이터 반환 시 생성일자 포함해서 최신 데이터 띄움.
 
     ![메인페이지](https://github.com/potato-club/dessert-gallery-back/assets/84797433/6be20da2-4be6-4011-b32d-f2a05b855636)
 
 - 공지 게시판
-    - 입력 바람
+    - 
 
     ![공지 게시판](https://github.com/potato-club/dessert-gallery-back/assets/84797433/e473dde4-63de-444c-996d-f0c58e63f97a)
 
