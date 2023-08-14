@@ -154,5 +154,5 @@
 
 <br/>
 
-**협업한 프론트 팀의 깃허브 주소** : [Front](https://github.com/potato-club/meonghae_front)
+**협업한 프론트 팀의 깃허브 주소** : [https://github.com/potato-club/meonghae_front](https://github.com/potato-club/meonghae_front)
 
