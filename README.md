@@ -154,5 +154,5 @@
 
 <br/>
 
-## 💫 개발 경험에 대한 평가
+**협업한 프론트 팀의 깃허브 주소** : [Front](https://github.com/potato-club/meonghae_front)
 
