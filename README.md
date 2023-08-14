@@ -101,22 +101,29 @@
     ![메인페이지](https://github.com/potato-club/dessert-gallery-back/assets/84797433/6be20da2-4be6-4011-b32d-f2a05b855636)
 
 - 공지 게시판
-    - 
+    - 가게 공지에 대한 조회 가능.
+    - 공지 게시판에는 공지사항인지 이벤트인지 구분해서 작성함.
+    - 모든 유저가 공지 게시판 확인 가능함.
 
     ![공지 게시판](https://github.com/potato-club/dessert-gallery-back/assets/84797433/e473dde4-63de-444c-996d-f0c58e63f97a)
 
-- 가게 게시글
-    - 입력 바람
+- 가게 게시판
+    - 지역과 키워드를 통해 가게 검색 가능함.
+    - 지역은 가게의 위치 정보 기반으로 검색.
+    - 키워드는 가게 게시글의 해시태그 기반으로 검색.
+    - 정렬은 최신순, 평점순, 팔로워순 3가지로 가능함.
 
-    ![가게 게시글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/edae59f7-6cd1-4980-ae04-2cf960d81ae3)
+    ![가게 게시판](https://github.com/potato-club/dessert-gallery-back/assets/84797433/edae59f7-6cd1-4980-ae04-2cf960d81ae3)
 
 - 게시글 상세보기
-    - 입력 바람
+    - 가게에서 작성한 게시글의 세부 페이지.
+    - 유저들은 댓글 작성 및 북마크 가능.
+    - 예약하러 가기 클릭 시 일대일 채팅으로 연결.
 
     ![게시글 상세보기](https://github.com/potato-club/dessert-gallery-back/assets/84797433/ee991146-8f3d-4260-9792-d2f2bdff4e0e)
 
 - 캘린더
-    - 입력 바람
+    - 
 
     ![캘린더 관리](https://github.com/potato-club/dessert-gallery-back/assets/84797433/70438326-9208-4ca0-b647-da361bdb6c4a)
 
