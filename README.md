@@ -65,6 +65,8 @@
 
 - 로그인 구현 (User Service)
     
+    ![화면 캡처 2023-08-14 200614](https://github.com/potato-club/dessert-gallery-back/assets/84797433/cf563bf5-ff4f-477b-905c-304ee5a971a6)
+
 
 <br/>
 
