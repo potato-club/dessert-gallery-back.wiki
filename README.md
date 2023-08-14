@@ -63,9 +63,10 @@
 ## 🪄 서비스 핵심 기능 요약
 ### Screen UI
 
-- 로그인 구현 (User Service)
+- 로그인 구현 (User Service)   
     
-    ![화면 캡처 2023-08-14 200614](https://github.com/potato-club/dessert-gallery-back/assets/84797433/cf563bf5-ff4f-477b-905c-304ee5a971a6)
+    ![화면 캡처 2023-08-14 200832](https://github.com/potato-club/dessert-gallery-back/assets/84797433/6913c9f6-f124-405a-8a61-b1e5f415226f)
+
 
 
 <br/>
