@@ -74,57 +74,81 @@
 ## 🪄 서비스 핵심 기능 요약
 ### Screen UI
 
-- 로그인 구현   
+- 로그인 구현
+    - 자사 로그인과 카카오 로그인 두 개를 지원함.
+    - 자사 로그인 경우 첫 회원가입 때 2차 인증으로 메일 인증을 요구함.
+    - 회원가입할 때 손님인지 가게 사장님인지 선택 가능하며 추후 마이페이지 내 정보에서 변경 가능함.   
     
     ![화면 캡처 2023-08-14 200832](https://github.com/potato-club/dessert-gallery-back/assets/84797433/6913c9f6-f124-405a-8a61-b1e5f415226f)
 
 - 메인 페이지
+    - 입력 바람
 
     ![메인페이지](https://github.com/potato-club/dessert-gallery-back/assets/84797433/6be20da2-4be6-4011-b32d-f2a05b855636)
 
 - 공지 게시판
+    - 입력 바람
 
     ![공지 게시판](https://github.com/potato-club/dessert-gallery-back/assets/84797433/e473dde4-63de-444c-996d-f0c58e63f97a)
 
 - 가게 게시글
+    - 입력 바람
 
     ![가게 게시글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/edae59f7-6cd1-4980-ae04-2cf960d81ae3)
 
 - 게시글 상세보기
+    - 입력 바람
 
     ![게시글 상세보기](https://github.com/potato-club/dessert-gallery-back/assets/84797433/ee991146-8f3d-4260-9792-d2f2bdff4e0e)
 
 - 캘린더
+    - 입력 바람
 
     ![캘린더 관리](https://github.com/potato-club/dessert-gallery-back/assets/84797433/70438326-9208-4ca0-b647-da361bdb6c4a)
 
 - 후기글
+    - 입력 바람
 
     ![후기글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/28ce6479-7e1d-483a-a1ce-c1ce63937c20)
 
     ![후기 작성](https://github.com/potato-club/dessert-gallery-back/assets/84797433/c715d1ee-d4de-4ed0-868c-7669db929175)
 
 - 마이페이지 : 내 프로필 설정
+    - 내 프로필 정보를 보거나 수정 가능함.
+    - 가게 사장님이고 가게를 등록했다면 가게 정보도 출력함.
 
     ![마이페이지](https://github.com/potato-club/dessert-gallery-back/assets/84797433/0edb883a-e21a-4d34-97ae-e5b127e16f94)
 
 - 마이페이지 : 팔로우 관리
+    - 팔로우 한 가게 or 손님들 목록을 한 페이지 당 15개씩 보여줌.
+    - 한 쪽에서 먼저 팔로우를 취소하면 같이 취소됨.
+    - 팔로우 신청은 가게 메인페이지에서 팔로우 버튼을 누르면 맺어짐.
 
     ![팔로우](https://github.com/potato-club/dessert-gallery-back/assets/84797433/f2af2619-6dc0-4e8e-9250-1011792e6356)
 
 - 마이페이지 : 1대1 채팅
+    - 팔로우가 정상적으로 맺어졌다면 이용 가능한 서비스.
+    - 팔로우를 맺고 오른쪽 위 더 보기 창에서 채팅 버튼을 누르면 채팅방이 생성됨.
+    - 한 쪽에서 채팅방을 나오게 되면 같이 나와지고 방을 삭제함.
+    - 채팅 내역은 1달동안 보관되고 1달이 지난 내역은 Spring Scheduler 가 자동으로 삭제함. 
 
     ![1대1 채팅](https://github.com/potato-club/dessert-gallery-back/assets/84797433/82f4f884-ccde-42ba-9fe5-8741aa8b8f51)
 
 - 마이페이지 : 북마크
+    - 입력 바람
 
      ![북마크](https://github.com/potato-club/dessert-gallery-back/assets/84797433/8f16c5c8-0230-41fc-b96a-a886e23674be)
 
 - 마이페이지 : 내가 쓴 글
+    - 입력 바람
 
     ![내가 쓴 글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/725af2ac-eba7-4dc2-ac57-83a670563f5e)
 
 - 카카오 맵
+    - 카카오 맵을 이용할 수 있는 방법은 메인 페이지에서 바로 카카오 맵으로 이동하는 것과 가게 메인 페이지에서 카카오 맵으로 가는 것 총 2가지다.
+    - 전자는 미리 살펴볼 지역을 모달로 받아 해당 지역의 한 지점으로부터의 주변 가게들 리스트를 반환함.
+    - 후자는 미리 특정된 좌표가 있기 때문에 해당 가게의 위치와 주변 가게들의 리스트를 반환함.
+    - 옆의 검색으로 해시태그 등을 입력해 원하는 가게들을 검색할 수 있고 리스트의 가게를 누르면 상세 정보와 위치가 나타남.
 
     ![카카오맵](https://github.com/potato-club/dessert-gallery-back/assets/84797433/e5af4672-4d9c-48a1-bed9-b7aa4b32c4cd)
 
