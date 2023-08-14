@@ -123,12 +123,14 @@
     ![게시글 상세보기](https://github.com/potato-club/dessert-gallery-back/assets/84797433/ee991146-8f3d-4260-9792-d2f2bdff4e0e)
 
 - 캘린더
-    - 
+    - 예약/휴무일/이벤트 로 구분해서 일정 등록 가능.
+    - 캘린더 일정 조회는 연도와 월 정보를 받아서 보여줌.
+    - 가게 페이지에서 볼 수 있는 캘린더와 구분되어 해당 캘린더는 사장님 본인만 모든 일정 확인 가능.
 
     ![캘린더 관리](https://github.com/potato-club/dessert-gallery-back/assets/84797433/70438326-9208-4ca0-b647-da361bdb6c4a)
 
 - 후기글
-    - 입력 바람
+    - 
 
     ![후기글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/28ce6479-7e1d-483a-a1ce-c1ce63937c20)
 
