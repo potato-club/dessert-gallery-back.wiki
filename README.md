@@ -130,7 +130,8 @@
     ![캘린더 관리](https://github.com/potato-club/dessert-gallery-back/assets/84797433/70438326-9208-4ca0-b647-da361bdb6c4a)
 
 - 후기글
-    - 
+    - 일대일 채팅을 통한 거래 완료 후 유저는 후기 작성 가능.
+    - 해당 후기 목록들은 가게 후기탭을 통해 조회 가능.
 
     ![후기글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/28ce6479-7e1d-483a-a1ce-c1ce63937c20)
 
@@ -158,12 +159,14 @@
     ![1대1 채팅](https://github.com/potato-club/dessert-gallery-back/assets/84797433/82f4f884-ccde-42ba-9fe5-8741aa8b8f51)
 
 - 마이페이지 : 북마크
-    - 입력 바람
+    - 유저는 가게 게시글에 대해 북마크 등록 가능.
+    - 마이페이지를 통해 본인이 북마크 등록한 게시글 목록 조회 가능.
 
      ![북마크](https://github.com/potato-club/dessert-gallery-back/assets/84797433/8f16c5c8-0230-41fc-b96a-a886e23674be)
 
 - 마이페이지 : 내가 쓴 글
-    - 입력 바람
+    - 유저 본인이 작성한 후기 목록 조회 가능.
+    - 작성한 후기에 대한 수정이나 삭제 가능.
 
     ![내가 쓴 글](https://github.com/potato-club/dessert-gallery-back/assets/84797433/725af2ac-eba7-4dc2-ac57-83a670563f5e)
 
